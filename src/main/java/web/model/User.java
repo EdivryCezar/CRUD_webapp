@@ -16,6 +16,8 @@ public class User {
 
     private String email;
 
+    private String somethingNew;
+
     public  User() {
 
     }
